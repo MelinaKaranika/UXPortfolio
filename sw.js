@@ -2,7 +2,7 @@
    Media files are stored as <name>.bin (AES-GCM, 12-byte IV first).
    The page hands this worker the key after the passcode is entered. */
 const TYPES={jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',webp:'image/webp',gif:'image/gif',svg:'image/svg+xml',mp4:'video/mp4',webm:'video/webm',pdf:'application/pdf'};
-const LOCKED=['ai/','esg/','games/','fintech/','web-apps/'];
+const LOCKED=['ai/','esg/','games/','fintech/','web-apps/','cv/'];
 let KEY=null;
 const cache=new Map(); // recent decrypted files (videos are requested in ranges)
 self.addEventListener('install',()=>self.skipWaiting());
